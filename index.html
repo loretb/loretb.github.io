@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hagelslag en muizenstrontjes | Oorsprong, merken, namen en Belgische ontbijtpret</title>
+    <meta
+      name="description"
+      content="Ontdek de oorsprong van hagelslag en muizenstrontjes, de bekendste merken, regionale namen, geschiedenis en Belgische ontbijttradities op één speelse, meertalige pagina."
+    />
+    <meta
+      name="keywords"
+      content="hagelslag, muizenstrontjes, chocoladehagelslag, oorsprong hagelslag, merken hagelslag, Venz, De Ruijter, Belgische namen hagelslag, ontbijt België"
+    />
+    <meta name="author" content="OpenAI Codex" />
+    <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
+    <meta property="og:locale" content="nl_BE" />
+    <meta property="og:title" content="Hagelslag en muizenstrontjes" />
+    <meta
+      property="og:description"
+      content="Een rijke Belgische onepager over hagelslag: oorsprong, merken, namen, geschiedenis en interactieve ontbijtpret."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://commons.wikimedia.org/wiki/Special:FilePath/Hagelslag.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700;800&family=Manrope:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": "Hagelslag en muizenstrontjes",
+        "inLanguage": "nl-BE",
+        "about": [
+          "Hagelslag",
+          "Muizenstrontjes",
+          "Chocoladehagelslag",
+          "Belgische ontbijtgewoonten"
+        ],
+        "description": "Een meertalige onepager over hagelslag, de oorsprong, merken, varianten en Belgische bijnamen.",
+        "primaryImageOfPage": "https://commons.wikimedia.org/wiki/Special:FilePath/Hagelslag.jpg"
+      }
+    </script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero" id="top">
+        <nav class="topbar" aria-label="Hoofdnavigatie">
+          <a class="brand-lockup" href="#top" aria-label="Ga naar boven">
+            <span class="brand-badge">HS</span>
+            <span>Hagelslag</span>
+          </a>
+
+          <div class="topbar-right">
+            <div class="nav-links">
+              <a href="#story" data-i18n="navStory">Verhaal</a>
+              <a href="#brands" data-i18n="navBrands">Merken</a>
+              <a href="#names" data-i18n="navNames">Namen</a>
+              <a href="#play" data-i18n="navPlay">Spelen</a>
+              <a href="#faq" data-i18n="navFaq">FAQ</a>
+            </div>
+
+            <div class="language-switcher" aria-label="Language switcher">
+              <button class="lang-button active" type="button" data-lang="nl">NL</button>
+              <button class="lang-button" type="button" data-lang="en">EN</button>
+              <button class="lang-button" type="button" data-lang="fr">FR</button>
+            </div>
+          </div>
+        </nav>
+
+        <div class="hero-grid">
+          <section class="hero-copy">
+            <p class="eyebrow" data-i18n="heroEyebrow">Belgische ontbijticonen, Nederlandse roots, veel te veel charme</p>
+            <h1 data-i18n="heroTitle">Hagelslag en muizenstrontjes: klein beleg, groot cultureel verhaal.</h1>
+            <p class="hero-text" data-i18n="heroText">
+              Hagelslag is veel meer dan chocolade op brood. Het is nostalgie, ontbijtcomfort, taalgrap en culinaire identiteit in één. Op deze pagina ontdek je de oorsprong, de bekendste merken, de Vlaamse bijnaam <strong>muizenstrontjes</strong> en waarom de liefde voor deze korrels al generaties meegaat.
+            </p>
+
+            <div class="hero-actions">
+              <a class="button button-primary" href="#play" data-i18n="heroCtaPrimary">Bouw je boterham</a>
+              <button class="button button-secondary" id="sprinkle-toggle" type="button" data-i18n="heroCtaSecondary">Start strooiselmodus</button>
+            </div>
+
+            <ul class="hero-stats" aria-label="Snelle feiten">
+              <li>
+                <strong>1919</strong>
+                <span data-i18n="statOne">Vaak geciteerd startpunt van hagelslag in Amsterdam</span>
+              </li>
+              <li>
+                <strong>1936</strong>
+                <span data-i18n="statTwo">Venz maakt chocoladehagelslag groot</span>
+              </li>
+              <li>
+                <strong>3 talen</strong>
+                <span data-i18n="statThree">Nederlands eerst, daarna Engels en Frans</span>
+              </li>
+            </ul>
+          </section>
+
+          <aside class="hero-visual">
+            <div class="jar-card">
+              <div class="jar">
+                <div class="jar-label" data-i18n="jarLabel">HAGELSLAGMETER</div>
+                <div class="jar-window">
+                  <div class="jar-fill" id="jar-fill"></div>
+                </div>
+                <div class="jar-meter">
+                  <span data-i18n="jarLow">Braaf</span>
+                  <span data-i18n="jarHigh">Overdreven</span>
+                </div>
+              </div>
+
+              <div class="floating-note">
+                <strong data-i18n="noteTitle">Wist je dit?</strong>
+                <p data-i18n="noteText">
+                  De naam <em>hagelslag</em> verwijst naar een hagelbui: precies het effect van korrels die over een boterham regenen.
+                </p>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <div class="sprinkle-rain" id="sprinkle-rain" aria-hidden="true"></div>
+      </header>
+
+      <main>
+        <section class="section intro-section">
+          <div class="intro-grid">
+            <article class="intro-card">
+              <p class="eyebrow" data-i18n="seoEyebrow">SEO-intro</p>
+              <h2 data-i18n="seoTitle">Wat is hagelslag precies?</h2>
+              <p data-i18n="seoTextOne">
+                Hagelslag is een populaire Nederlandse en Belgische broodtopping van zoete korrels, meestal chocolade, die vooral op beboterde boterhammen of beschuit gegeten wordt. In Vlaanderen hoor je ook vaak <strong>muizenstrontjes</strong>, een bijnaam die tegelijk grof en vertederend is.
+              </p>
+              <p data-i18n="seoTextTwo">
+                Deze onepager bundelt de geschiedenis van hagelslag, de rol van merken zoals Venz en De Ruijter, de verschillende productnamen zoals <em>chocoladehagelslag</em>, <em>vruchtenhagel</em> en <em>vlokken</em>, en de Belgische context waarin muizenstrontjes een begrip werd.
+              </p>
+            </article>
+
+            <article class="intro-card highlight-card">
+              <p class="eyebrow" data-i18n="highlightEyebrow">Waarom dit onderwerp blijft scoren</p>
+              <ul class="highlight-list">
+                <li data-i18n="highlightOne">Sterke zoekwoorden rond oorsprong, merken, varianten en benamingen</li>
+                <li data-i18n="highlightTwo">Culturele relevantie in België en Nederland</li>
+                <li data-i18n="highlightThree">Combinatie van geschiedenis, nostalgie en ontbijtbeleving</li>
+                <li data-i18n="highlightFour">Meertalige inhoud voor breder bereik</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section class="section story-section" id="story">
+          <div class="section-heading">
+            <p class="eyebrow" data-i18n="storyEyebrow">Oorsprong en geschiedenis</p>
+            <h2 data-i18n="storyTitle">Van anijskorrel tot chocolade-icoon.</h2>
+            <p data-i18n="storyIntro">
+              De bekendste oorsprongsverhalen situeren hagelslag in Amsterdam rond <strong>1919</strong>, waar B.E. Dieperink van VENCO kleine anijskorrels zou hebben ontwikkeld tijdens een hagelbui. Chocoladehagelslag kwam later en werd het product dat vandaag het meest herkenbaar is.
+            </p>
+          </div>
+
+          <div class="timeline">
+            <article class="timeline-card">
+              <span class="year">1919</span>
+              <h3 data-i18n="timeOneTitle">Eerste hagelslag</h3>
+              <p data-i18n="timeOneText">Vroege hagelslag was eerder anijsachtig dan chocoladeachtig. Dat maakt de chocoladeversie historisch gezien een tweede hoofdstuk.</p>
+            </article>
+            <article class="timeline-card">
+              <span class="year">1928</span>
+              <h3 data-i18n="timeTwoTitle">Meer smaken</h3>
+              <p data-i18n="timeTwoText">De Ruijter bouwde verder op fruit- en anijsvarianten. Daardoor ontstonden productnamen zoals vruchtenhagel naast het algemene hagelslagverhaal.</p>
+            </article>
+            <article class="timeline-card">
+              <span class="year">1936</span>
+              <h3 data-i18n="timeThreeTitle">Chocolade wint</h3>
+              <p data-i18n="timeThreeText">Venz wordt breed genoemd als merk dat chocoladehagelslag commercieel groot maakte en op de ontbijttafel verankerde.</p>
+            </article>
+            <article class="timeline-card">
+              <span class="year" data-i18n="timeFourYear">Vandaag</span>
+              <h3 data-i18n="timeFourTitle">Cultureel erfgoed</h3>
+              <p data-i18n="timeFourText">Vandaag leeft hagelslag voort als comfortfood, jeugdherinnering, exportproduct en bron van eindeloze discussies over hoeveel te veel is.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section image-band" aria-label="Foto's van hagelslag">
+          <figure class="photo-card photo-large">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hagelslag.jpg" alt="Close-up van chocoladehagelslag" loading="lazy" />
+            <figcaption data-i18n="captionOne">Klassieke close-up van hagelslag. Beeld via Wikimedia Commons.</figcaption>
+          </figure>
+          <figure class="photo-card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Two_open_faced_sandwiches_with_hagelslag.jpg" alt="Boterhammen met hagelslag" loading="lazy" />
+            <figcaption data-i18n="captionTwo">Open boterhammen met hagelslag. Beeld via Wikimedia Commons.</figcaption>
+          </figure>
+          <figure class="photo-card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hagelslag_on_English_muffin.jpg" alt="Hagelslag op een beboterde muffin" loading="lazy" />
+            <figcaption data-i18n="captionThree">Meer bewijs dat boter plus hagelslag bijna altijd werkt. Beeld via Wikimedia Commons.</figcaption>
+          </figure>
+        </section>
+
+        <section class="section brand-section" id="brands">
+          <div class="section-heading">
+            <p class="eyebrow" data-i18n="brandsEyebrow">Merken en markt</p>
+            <h2 data-i18n="brandsTitle">De merken die hagelslag groot maakten.</h2>
+            <p data-i18n="brandsIntro">
+              Hagelslag is een categorie met veel spelers, maar een paar namen blijven telkens terugkomen in de geschiedenis en in het collectieve geheugen.
+            </p>
+          </div>
+
+          <div class="brand-grid">
+            <article class="brand-card">
+              <div class="brand-mark">V</div>
+              <h3>Venz</h3>
+              <p data-i18n="brandVenz">Venz is hét merk dat het sterkst met chocoladehagelslag geassocieerd wordt. Het merk gaf de categorie schaal, zichtbaarheid en dagelijks ritueel.</p>
+            </article>
+            <article class="brand-card">
+              <div class="brand-mark">D</div>
+              <h3>De Ruijter</h3>
+              <p data-i18n="brandRuijter">De Ruijter is cruciaal voor variatie: muisjes, vruchtenhagel en andere strooiproducten die mee het taalgebruik en de traditie vormden.</p>
+            </article>
+            <article class="brand-card">
+              <div class="brand-mark">S</div>
+              <h3 data-i18n="brandStoreTitle">Huismerken</h3>
+              <p data-i18n="brandStoreText">Supermarkten maakten hagelslag nog alledaagser met budgetvriendelijke, pure en extra-grote varianten voor elk type ontbijteter.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section names-section" id="names">
+          <div class="section-heading">
+            <p class="eyebrow" data-i18n="namesEyebrow">Benamingen en varianten</p>
+            <h2 data-i18n="namesTitle">Eén product, veel woorden, nog meer meningen.</h2>
+          </div>
+
+          <div class="name-explorer">
+            <div class="name-tabs" role="tablist" aria-label="Regionale namen">
+              <button class="name-tab active" type="button" data-region="netherlands" data-i18n="tabNetherlands">Nederland</button>
+              <button class="name-tab" type="button" data-region="belgium" data-i18n="tabBelgium">België</button>
+              <button class="name-tab" type="button" data-region="flavors" data-i18n="tabFlavors">Smaken</button>
+            </div>
+
+            <div class="name-panel" id="name-panel"></div>
+          </div>
+
+          <div class="glossary-grid">
+            <article class="glossary-card">
+              <h3>Hagelslag</h3>
+              <p data-i18n="glossaryHagelslag">De algemene Nederlandse term voor zoete strooikorrels op brood.</p>
+            </article>
+            <article class="glossary-card">
+              <h3>Chocoladehagelslag</h3>
+              <p data-i18n="glossaryChocolate">De bekendste variant, meestal bedoeld wanneer mensen gewoon “hagelslag” zeggen.</p>
+            </article>
+            <article class="glossary-card">
+              <h3>Muizenstrontjes</h3>
+              <p data-i18n="glossaryMouse">Een volkse Vlaamse bijnaam voor chocoladehagelslag. Onsmakelijk letterlijk, onweerstaanbaar in toon.</p>
+            </article>
+            <article class="glossary-card">
+              <h3>Muisjes</h3>
+              <p data-i18n="glossaryMuisjes">Meestal anijszaadjes met suikerlaagje, vaak bij geboortes, maar in de volksmond soms door elkaar gebruikt.</p>
+            </article>
+            <article class="glossary-card">
+              <h3>Vruchtenhagel</h3>
+              <p data-i18n="glossaryFruit">Fruitige korrels die de kleurrijke kant van de categorie tonen.</p>
+            </article>
+            <article class="glossary-card">
+              <h3>Vlokken</h3>
+              <p data-i18n="glossaryFlakes">Geen korrels maar chocoladevlokken, wel familie van hetzelfde ontbijtritueel.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section play-section" id="play">
+          <div class="section-heading">
+            <p class="eyebrow" data-i18n="playEyebrow">Interactieve speeltuin</p>
+            <h2 data-i18n="playTitle">Maak, test en verdedig je ideale hagelslagontbijt.</h2>
+          </div>
+
+          <div class="play-grid">
+            <article class="interactive-card sandwich-card">
+              <h3 data-i18n="builderTitle">Bouw je boterham</h3>
+              <p data-i18n="builderIntro">Kies je boterlaag, strooidichtheid en smaak. De preview reageert live en blijft stabiel in plaats van willekeurig heen en weer te springen.</p>
+
+              <div class="sandwich-preview" aria-live="polite">
+                <div class="toast" id="toast">
+                  <div class="butter-layer" id="butter-layer"></div>
+                  <div class="sprinkle-layer" id="sprinkle-layer"></div>
+                </div>
+              </div>
+
+              <div class="preset-row" id="preset-row">
+                <button class="preset-button active" type="button" data-preset="balanced" data-i18n="presetBalanced">Gebalanceerd</button>
+                <button class="preset-button" type="button" data-preset="kid" data-i18n="presetKid">Kinderfeest</button>
+                <button class="preset-button" type="button" data-preset="pure" data-i18n="presetPure">Extra puur</button>
+                <button class="preset-button" type="button" data-preset="light" data-i18n="presetLight">Voorzichtig</button>
+              </div>
+
+              <div class="controls">
+                <label for="spread-range" data-i18n="butterLabel">Hoeveel boter?</label>
+                <input id="spread-range" type="range" min="0" max="100" value="60" />
+                <div class="range-output" id="butter-output"></div>
+
+                <label for="sprinkle-range" data-i18n="densityLabel">Hoeveel hagelslag?</label>
+                <input id="sprinkle-range" type="range" min="10" max="60" value="30" />
+                <div class="range-output" id="sprinkle-output"></div>
+
+                <label for="flavor-select" data-i18n="flavorLabel">Welke stijl?</label>
+                <select id="flavor-select">
+                  <option value="classic" data-i18n="optionClassic">Klassieke chocolade</option>
+                  <option value="white" data-i18n="optionWhite">Witte chocolade</option>
+                  <option value="fruit" data-i18n="optionFruit">Vruchtenhagel</option>
+                  <option value="party" data-i18n="optionParty">Blauw-wit feest</option>
+                </select>
+              </div>
+
+              <p class="result-line" id="builder-result"></p>
+            </article>
+
+            <article class="interactive-card quiz-card">
+              <h3 data-i18n="quizTitle">Welk type hagelslag ben jij?</h3>
+              <p data-i18n="quizIntro">Geen losse grap meer: dit is nu een echte mini-quiz met scorelogica, meerdere uitkomsten en direct vertaald resultaat.</p>
+
+              <form id="quiz-form">
+                <fieldset>
+                  <legend data-i18n="quizQ1">Hoe ziet jouw ideale ontbijt eruit?</legend>
+                  <label><input type="radio" name="pace" value="steady" checked /> <span data-i18n="quizQ1A">Rustig en klassiek</span></label>
+                  <label><input type="radio" name="pace" value="loud" /> <span data-i18n="quizQ1B">Luid en vrolijk</span></label>
+                  <label><input type="radio" name="pace" value="bold" /> <span data-i18n="quizQ1C">Kort maar intens</span></label>
+                </fieldset>
+
+                <fieldset>
+                  <legend data-i18n="quizQ2">Welke smaakbaan neem je?</legend>
+                  <label><input type="radio" name="flavor" value="classic" checked /> <span data-i18n="quizQ2A">Pure chocolade-zekerheid</span></label>
+                  <label><input type="radio" name="flavor" value="fruit" /> <span data-i18n="quizQ2B">Fruit en kleur</span></label>
+                  <label><input type="radio" name="flavor" value="anise" /> <span data-i18n="quizQ2C">Historische anijsenergie</span></label>
+                </fieldset>
+
+                <fieldset>
+                  <legend data-i18n="quizQ3">Welke naam wint voor jou?</legend>
+                  <label><input type="radio" name="name" value="hagelslag" checked /> Hagelslag</label>
+                  <label><input type="radio" name="name" value="muizenstrontjes" /> Muizenstrontjes</label>
+                  <label><input type="radio" name="name" value="muisjes" /> Muisjes</label>
+                </fieldset>
+
+                <button class="button button-primary full-width" type="submit" data-i18n="quizButton">Toon mijn resultaat</button>
+              </form>
+
+              <p class="quiz-result" id="quiz-result"></p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section faq-section" id="faq">
+          <div class="section-heading">
+            <p class="eyebrow">FAQ</p>
+            <h2 data-i18n="faqTitle">Veelgestelde vragen over hagelslag en muizenstrontjes.</h2>
+          </div>
+
+          <div class="faq-list">
+            <details>
+              <summary data-i18n="faqOneQ">Wat is hagelslag?</summary>
+              <p data-i18n="faqOneA">Hagelslag is zoet broodbeleg in korrelvorm, meestal van chocolade, dat vooral op beboterde boterhammen of beschuit wordt gegeten.</p>
+            </details>
+            <details>
+              <summary data-i18n="faqTwoQ">Waarom zeggen Vlamingen muizenstrontjes?</summary>
+              <p data-i18n="faqTwoA">Muizenstrontjes is een speelse bijnaam in Vlaanderen voor chocoladehagelslag, gebaseerd op de vorm en grootte van de korrels.</p>
+            </details>
+            <details>
+              <summary data-i18n="faqThreeQ">Wie vond hagelslag uit?</summary>
+              <p data-i18n="faqThreeA">De meest geciteerde oorsprong verwijst naar B.E. Dieperink van VENCO in Amsterdam rond 1919, terwijl chocoladehagelslag later door merken als Venz groot werd gemaakt.</p>
+            </details>
+            <details>
+              <summary data-i18n="faqFourQ">Wat zijn de bekendste merken?</summary>
+              <p data-i18n="faqFourA">Venz en De Ruijter zijn de twee namen die historisch het vaakst met hagelslag worden verbonden, naast vele huismerken.</p>
+            </details>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div>
+          <h2 data-i18n="footerTitle">Kleine korrels, groot ontbijtverhaal.</h2>
+          <p data-i18n="footerText">
+            Deze pagina combineert historische samenvattingen over hagelslag, merkgeschiedenis van Venz en De Ruijter, gangbare Belgische en Nederlandse benamingen en vrij beschikbare beelden uit Wikimedia Commons.
+          </p>
+        </div>
+
+        <div class="source-list">
+          <a href="https://en.wikipedia.org/wiki/Hagelslag" target="_blank" rel="noreferrer">Wikipedia: Hagelslag</a>
+          <a href="https://www.thespruceeats.com/hagelslag-history-varieties-and-uses-1128744" target="_blank" rel="noreferrer">The Spruce Eats: history and varieties</a>
+          <a href="https://commons.wikimedia.org/wiki/Category:Hagelslag" target="_blank" rel="noreferrer">Wikimedia Commons: hagelslag</a>
+          <a href="https://eostrace.be/traces/trace-van-chocolade/verwerking/chocoladehagelslag" target="_blank" rel="noreferrer">EOS Tracé: chocoladehagelslag</a>
+        </div>
+      </footer>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
